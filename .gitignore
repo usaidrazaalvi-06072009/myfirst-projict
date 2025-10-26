@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> My fitst application </h1>
+    <p>01/05/2025</p>
+    <p>dear sir</p>
+    <p>monday</p>
+    <p>my first assiment in html </p>
+    <p>I am writing to appaly for tje position of sale assistant in ABC cloting in Ldt would bring important skill to the position </p>
+
+    <ul>
+        <li>time manegment or strong organisation skil</li>
+        <li>cash headling and sale abilite</li>
+        <li>motivation and dadication</li>
+
+    </ul>
+    <p>thanks you for consedaring my application .</p><br>
+    <p>your sinsireiy</p>
+
+
+
+</body>
+</html>
